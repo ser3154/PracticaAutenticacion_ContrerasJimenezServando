@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "512123698519",
+    "project_id": "ejemplologin-b3e4c",
+    "storage_bucket": "ejemplologin-b3e4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512123698519:android:b4cafcd23e49d731d95212",
+        "android_client_info": {
+          "package_name": "servando.contreras.practicaautenticacion_contrerasjimenezservando"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzXva8ndy8GnUpkhXoNvyeD48YYdJ_SI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512123698519:android:56fa38744e7eecfcd95212",
+        "android_client_info": {
+          "package_name": "servando.contreras.practicaautentication_contrerasjimenezservando"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzXva8ndy8GnUpkhXoNvyeD48YYdJ_SI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
